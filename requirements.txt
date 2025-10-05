@@ -1,0 +1,12 @@
+# === Core dependencies ===
+python-dotenv==1.1.1        # newer stable version
+pandas==2.2.3               # okay
+rich>=13.9.2                # allow newer patch versions
+google-generativeai>=0.8.3,<0.9   # or pin to 0.8.5 if you want stability
+
+# === Optional ===
+requests>=2.32.3
+tqdm>=4.66.5
+
+# === Dev utilities ===
+ipython>=8.27.0
